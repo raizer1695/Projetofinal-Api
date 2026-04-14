@@ -1,5 +1,5 @@
 # Projetofinal-Api
-# 🚀 API de Tarefas (Node.js + SQLite)
+# API de Tarefas (Node.js + SQLite)
 
 Projeto completo de API REST desenvolvido com Node.js, Express e SQLite, contendo autenticação JWT, CRUD completo, filtros, paginação e testes automatizados.
 
